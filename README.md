@@ -32,11 +32,23 @@ https://github.com/eajakap/account-service-jwt-security-demo
 
 ### Payment Tracker Demo
 
-Application demonstrating ...
+### Spring Boot Payment Tracker Demo
 
-Repository:
-https://github.com/eajakap/payment-tracker-demo
+Spring Boot REST application demonstrating a layered payment-transfer service with relational persistence and multiple local database configurations.
 
+**Highlights**
+- Java 17 and Spring Boot
+- REST API
+- Controller, service, repository, and entity layers
+- Spring Data JPA
+- H2 database for local development
+- PostgreSQL with Docker
+- Schema and seed-data initialization
+- Centralized exception handling
+- Maven
+- Automated tests
+
+**Repository:** https://github.com/eajakap/spring-boot-payment-tracker-demo
 ## Distributed Systems
 
 ### Spring Boot CQRS Demo
