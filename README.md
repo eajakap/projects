@@ -1,110 +1,119 @@
-# Technical Projects
+# Engineering Projects
 
-A portfolio of hands-on projects demonstrating backend engineering,
-application security, distributed systems, data engineering, and analytics.
+A portfolio of hands-on projects exploring backend engineering, application security, distributed systems, resilience, data platforms, and software architecture.
 
-## Backend Engineering & Security
+The projects emphasize implementation, testing, operational behavior, and engineering tradeoffs rather than isolated code samples.
 
-### Account Service - JWT Security Demo
+## Featured Projects
 
-Spring Boot REST API demonstrating authentication and authorization patterns.
+### 🔐 Account Service — JWT & OAuth2 Security
 
-Highlights:
+A Spring Boot Account Service exploring multiple authentication and authorization models, from locally issued JWTs through external identity-provider integration.
 
+**Key engineering areas**
 - Spring Security
-- JWT authentication
-- HMAC-signed JWTs
-- RSA-signed JWTs
+- HMAC and RSA JWT validation
 - OAuth2 Resource Server
-- Keycloak
+- Keycloak integration
 - Authorization Code + PKCE
-- scopes and roles
-- resource ownership authorization
-- Docker
-- automated security testing
+- Scope- and role-based authorization
+- Resource ownership enforcement
+- Docker-based local identity environment
+- Security-focused automated testing
 - JaCoCo coverage
-- AI-assisted engineering workflow
+- AI-assisted implementation, testing, and independent review workflow
 
-Repository:
-https://github.com/eajakap/account-service-jwt-security-demo
+**Repository:** [account-service-jwt-security-demo](https://github.com/eajakap/account-service-jwt-security-demo)
 
 ---
 
-### Payment Tracker Demo
+### ⚡ Spring Boot Kafka Resilience Demo
 
-### Spring Boot Payment Tracker Demo
+An event-driven Spring Boot application combining Kafka messaging with failure-handling and service-resilience patterns.
 
-Spring Boot REST application demonstrating a layered payment-transfer service with relational persistence and multiple local database configurations.
+**Key engineering areas**
+- Apache Kafka producer and consumer
+- Keyed event publishing and partitioning
+- Idempotent producer configuration
+- Concurrent consumers
+- Consumer retries and dead-letter topics
+- Resilience4j retry and circuit breaker patterns
+- Bulkhead isolation
+- External pricing-service integration
+- Last-known-price fallback
+- Embedded Kafka and Testcontainers testing
+- Docker-based local environment
 
-**Highlights**
-- Java 17 and Spring Boot
-- REST API
-- Controller, service, repository, and entity layers
+**Repository:** [spring-boot-kafka-resilience-demo](https://github.com/eajakap/spring-boot-kafka-resilience-demo)
+
+---
+
+### 🧭 Spring Boot CQRS Demo
+
+A Spring Boot application demonstrating Command Query Responsibility Segregation by separating write and read paths and using different data-access approaches for each.
+
+**Key engineering areas**
+- CQRS architecture
+- Separate command and query models
+- Spring Data JPA command-side persistence
+- `JdbcClient` query-side reads
+- MySQL
+- REST API validation
+- Problem Details error handling
+- Docker
+- Kubernetes deployment
+- H2-backed tests
+- Testcontainers integration testing
+- Architecture and operations documentation
+
+**Repository:** [spring-boot-cqrs-demo](https://github.com/eajakap/spring-boot-cqrs-demo)
+
+---
+
+### 💳 Spring Boot Payment Tracker Demo
+
+A layered Spring Boot payment-transfer application demonstrating REST APIs and relational persistence across lightweight local and containerized database environments.
+
+**Key engineering areas**
+- Spring Boot REST API
+- Controller / service / repository layering
 - Spring Data JPA
-- H2 database for local development
+- H2 for local development
 - PostgreSQL with Docker
-- Schema and seed-data initialization
+- Database schema and seed-data initialization
 - Centralized exception handling
 - Maven
 - Automated tests
 
-**Repository:** https://github.com/eajakap/spring-boot-payment-tracker-demo
-## Distributed Systems
+**Repository:** [spring-boot-payment-tracker-demo](https://github.com/eajakap/spring-boot-cqrs-demo)
 
-### Spring Boot CQRS Demo
-
-Spring Boot application demonstrating Command Query Responsibility Segregation (CQRS) by separating write and read paths.
-
-**Highlights**
-- Java 17 and Spring Boot 3
-- Separate command and query packages, models, handlers, and controllers
-- Spring Data JPA for command-side persistence
-- `JdbcClient` for query-side reads
-- MySQL
-- REST API validation and problem-detail error handling
-- Docker support
-- Kubernetes deployment configuration
-- Unit and integration testing
-- Architecture and operational documentation
-
-**Repository:** https://github.com/eajakap/spring-boot-cqrs-demo
 ---
 
-### Kafka Demo
-
-### Spring Boot Kafka Resilience Demo
-
-Event-driven Spring Boot application demonstrating Apache Kafka messaging and application resilience patterns.
-
-**Highlights**
-- Java 17 and Spring Boot
-- Kafka producer and consumer
-- Keyed messages and partitioned order processing
-- Idempotent producer configuration
-- Concurrent Kafka consumers
-- Consumer retry and dead-letter topic handling
-- Resilience4j retry and circuit breaker patterns
-- External pricing-service integration
-- Bulkhead isolation
-- Last-known-price cache fallback
-- Docker
-- Embedded Kafka and Testcontainers integration testing
-- Failure-path and resilience testing
-
-**Repository:** https://github.com/eajakap/spring-boot-kafka-resilience-demo
 ## Data Engineering & Analytics
 
 ### Supplier Analytics
 
-Data warehouse and BI solution focused on supplier performance,
-delivery, quality, spend, capacity, and supply risk analytics.
+A data warehouse and BI project focused on supplier performance, delivery, quality, spend, capacity, and supply-risk analytics.
 
-Repository:
-https://github.com/eajakap/supplier-analytics
+Areas explored include dimensional modeling, data integration, executive dashboards, supplier scorecards, and analytical reporting.
 
-## About
+**Repository:** Coming soon
 
-These projects are designed as hands-on implementations of architecture,
-engineering, security, distributed-system, and data-platform concepts.
-Each application is maintained in its own repository with independent
-documentation, tests, and Git history.
+---
+
+## Engineering Themes
+
+Across these projects I explore several recurring engineering concerns:
+
+- **Backend architecture:** layered services, CQRS, REST APIs, persistence boundaries
+- **Security:** JWT, OAuth2, Keycloak, authentication, authorization, resource ownership
+- **Distributed systems:** Kafka, asynchronous processing, retries, dead-letter handling
+- **Resilience:** circuit breakers, bulkheads, retry strategies, service fallbacks
+- **Data:** relational modeling, data warehousing, BI, analytical reporting
+- **Delivery:** Docker, Kubernetes, automated testing, documentation, and reproducible local environments
+
+## About This Portfolio
+
+Each application is maintained as an independent repository with its own source code, documentation, tests, and Git history.
+
+The goal is to demonstrate not only how a technology works, but how design choices affect security, failure behavior, maintainability, testability, and operations.
