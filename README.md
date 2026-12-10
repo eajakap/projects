@@ -60,12 +60,26 @@ Spring Boot application demonstrating Command Query Responsibility Segregation (
 
 ### Kafka Demo
 
-Hands-on distributed messaging project demonstrating Kafka concepts,
-producers, consumers, topics, and consumer groups.
+### Spring Boot Kafka Resilience Demo
 
-Repository:
-https://github.com/eajakap/kafka-demo
+Event-driven Spring Boot application demonstrating Apache Kafka messaging and application resilience patterns.
 
+**Highlights**
+- Java 17 and Spring Boot
+- Kafka producer and consumer
+- Keyed messages and partitioned order processing
+- Idempotent producer configuration
+- Concurrent Kafka consumers
+- Consumer retry and dead-letter topic handling
+- Resilience4j retry and circuit breaker patterns
+- External pricing-service integration
+- Bulkhead isolation
+- Last-known-price cache fallback
+- Docker
+- Embedded Kafka and Testcontainers integration testing
+- Failure-path and resilience testing
+
+**Repository:** https://github.com/eajakap/spring-boot-kafka-resilience-demo
 ## Data Engineering & Analytics
 
 ### Supplier Analytics
