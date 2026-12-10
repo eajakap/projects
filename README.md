@@ -39,14 +39,23 @@ https://github.com/eajakap/payment-tracker-demo
 
 ## Distributed Systems
 
-### CQRS Demo
+### Spring Boot CQRS Demo
 
-Demonstrates command/query responsibility separation and related
-application architecture patterns.
+Spring Boot application demonstrating Command Query Responsibility Segregation (CQRS) by separating write and read paths.
 
-Repository:
-https://github.com/eajakap/cqrs-demo
+**Highlights**
+- Java 17 and Spring Boot 3
+- Separate command and query packages, models, handlers, and controllers
+- Spring Data JPA for command-side persistence
+- `JdbcClient` for query-side reads
+- MySQL
+- REST API validation and problem-detail error handling
+- Docker support
+- Kubernetes deployment configuration
+- Unit and integration testing
+- Architecture and operational documentation
 
+**Repository:** https://github.com/eajakap/spring-boot-cqrs-demo
 ---
 
 ### Kafka Demo
